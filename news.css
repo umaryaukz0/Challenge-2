@@ -3,7 +3,7 @@ body{
 }
 .first{
     background-color: white;
-    width: 50%;
+    width: 47%;
     height: 410px;
     padding: 25px;
     margin-left: 320px;
@@ -28,10 +28,10 @@ button{
     border-color: black;
 }
 .pee{
-    width: 170%;
-    height: 440px;
-    margin-left: -5%;
-    margin-top: -55%; 
+    width: 150%;
+    height: 430px;
+    margin-left: 4.5%;
+    margin-top: -60%; 
 }
 .pia{
     width: 15px;
