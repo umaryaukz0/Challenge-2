@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(65, 62, 62);
+}
+.first{
+    background-color: white;
+    width: 50%;
+    height: 410px;
+    padding: 25px;
+    margin-left: 320px;
+    margin-top: 8%;
+    border-radius: 20px;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+button{
+    width: 45%;
+    height: 35px;
+    text-align: left;
+    background-color: white;
+    border-radius: 5px;
+    color: rgb(179, 174, 174);
+    border-color: rgb(179, 174, 174);  
+}
+.but{
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-color: black;
+}
+.pee{
+    width: 170%;
+    height: 440px;
+    margin-left: -5%;
+    margin-top: -55%; 
+}
+.pia{
+    width: 15px;
+    margin-right: 1%;
+}
+.pib{
+    width: 15px;
+    margin-right: 1%;
+}
+.pic{
+    width: 15px; 
+    margin-right: 1%;
+}
